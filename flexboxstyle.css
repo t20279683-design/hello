@@ -1,0 +1,146 @@
+.header {
+    display: flex;  /* Уникальная div */
+    justify-content: space-between;
+
+    background-color: rgb(255, 255, 255);
+    max-width: 1200px;
+    margin: 0 auto;
+
+    -webkit-box-shadow: 1px 1px 16px 12px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: 1px 1px 16px 12px rgba(0, 0, 0, 0.2);
+    box-shadow: 1px 1px 16px 12px rgba(0, 0, 0, 0.2);
+    border: 3px solid black;
+    border-radius:50px;
+    padding:50px;
+    background-image:url("https://avatars.mds.yandex.net/get-entity_search/1595090/1243831701/S600xU_2x");
+    background-size:cover;
+    background-position:center;
+    flex:1;
+}
+.ogurci {
+    font-family:'comic sans ms';
+    font-size:50px;
+    font-weight:650;
+    border-radius:50px;
+}
+ul {
+    font-family: 'comic sans ms';
+}
+li {
+    font-family: 'comic sans ms';
+}
+body {
+    background-image:url("https://img.freepik.com/free-psd/sushi-illustration-isolated_23-2151449600.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+.nav__list {
+    display: flex;
+    gap: 50px;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: rgb(181, 61, 61);
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.nav__link:hover {
+    color: #d63031;
+} 
+.nicesushi {
+    font-family:'comic sans ms';
+    font-size:50px;
+    font-weight:600;
+    margin: 0 auto;
+    text-align: center;
+    color:blueviolet;
+}
+a {
+    text-decoration: none;
+}
+body {
+font-family:'comic sans ms';
+}
+.promo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    max-width: 1200px;
+    margin: 0 auto;
+
+    gap: 50px;
+    margin-top: 50px;
+} 
+
+.promo__img {
+    flex:1;
+    background-position: center;
+    background-size: cover;
+    border-radius:50px;
+    margin-top:50px;
+    margin-right:100px;
+}
+button {
+    background-image:url("https://i.pinimg.com/474x/5a/cd/dc/5acddc86f4c6faa8005675d6db35d81c.jpg?nii=t");
+    flex:1;
+    background-position:center;
+    background-size:cover;
+    border-radius:50px;
+    border:4px solid black;
+    transition: all 0.1s ease-in-out;
+}
+button:hover {
+    border-radius:50px;
+    border:4px solid red;
+}
+a {
+    text-decoration: none;
+    color:rgb(0, 255, 200);
+}
+.card__1 {
+font-size:40px;
+}
+img {
+    border-radius:50px;
+    margin-bottom:100px;
+    display:flex;
+    justify-content:space-between;
+    align-items:bottom;
+    flex-direction:column;
+}
+.button2 {
+font-size:40px;
+color:red;
+}
+header {
+    font-size:40px;
+}
+.cards {
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    background-image:url("https://i.pinimg.com/originals/ab/f6/00/abf600fae687af5832606f9c52b1cc11.jpg?nii=t");
+    background-repeat:no-repeat;
+    background-size: cover;
+    border-radius:50px;
+    border:2px solid black;
+    background-position:bottom;
+    padding:670px;
+}
+.utomaki {
+    display:flex;
+    width:300px;
+    justify-content:center;
+    align-items:center;
+    margin:0 auto;
+}
+.card__img_1 {
+    display:flex;
+    width:300px;
+    justify-content:center;
+    align-items:center;
+    margin:0 auto;
+}
